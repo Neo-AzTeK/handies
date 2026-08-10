@@ -1,0 +1,7 @@
+name: testbox
+services:
+  debian:
+    image: debian:latest
+    tty: true
+    volumes:
+      - ./shared:/opt/shared
